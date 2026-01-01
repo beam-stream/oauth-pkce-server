@@ -1,0 +1,6 @@
+[project]
+name = "oauth-pkce-server"
+version = "1.0.0"
+license = "MIT"
+requires-python = ">=3.12"
+dependencies = []
