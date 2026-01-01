@@ -71,8 +71,9 @@ As shipped, the sample makes no API call: the home page shows only the granted s
 
 ## How long a refresh token lasts
 
-While your app is Testing, a refresh token works for 7 days from sign-in. Once it is Live, it lasts
-90 days from its last use. After that, BEAM answers a refresh with `invalid_grant`, and the server signs you out.
+A refresh token lasts 90 days, whether your app is Testing or Live, and each refresh returns a new one.
+BEAM's answer gives the seconds that are left in `refresh_token_expires_in`; this sample does not use it.
+When the refresh token has expired, BEAM answers a refresh with `invalid_grant`, and the server signs you out.
 
 ## Tests
 
